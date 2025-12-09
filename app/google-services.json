@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "787387442908",
+    "firebase_url": "https://ekaprak8-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ekaprak8",
+    "storage_bucket": "ekaprak8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787387442908:android:17d5d2805d9f145d6b3619",
+        "android_client_info": {
+          "package_name": "com.eka.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeeIbeG52sVsAEmUquDLrz6hZSY94ycdk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787387442908:android:946f26430b9c65d46b3619",
+        "android_client_info": {
+          "package_name": "com.eka.posttest8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeeIbeG52sVsAEmUquDLrz6hZSY94ycdk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
